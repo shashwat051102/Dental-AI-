@@ -1,0 +1,24 @@
+{
+  "name": "smilecare-dental-ai-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scalable backend for the SmileCare Dental AI assistant.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "dev": "node --env-file-if-exists=.env --watch src/server.js",
+    "redis:up": "docker compose up -d redis",
+    "redis:down": "docker compose down",
+    "redis:logs": "docker compose logs -f redis",
+    "test": "node --test --test-reporter=spec",
+    "test:watch": "node --test --watch"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "redis": "^5.0.0"
+  }
+}
